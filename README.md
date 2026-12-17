@@ -2,7 +2,7 @@
 
 **Computational Biologist | Structural Immunoinformatics | AI-Driven Protein Design**
 
-I am a Graduate Research Assistant at the Immunoinformatics Laboratory and Immunotherapy Innovation Center, Chonnam National University Medical School, South Korea, where I also pursue my M.S. in Biomedical Sciences. I will begin my PhD in the same laboratory next semester.
+I am a Graduate Research Assistant at the Immunoinformatics Laboratory and Immunotherapy Innovation Center, Chonnam National University Medical School, South Korea, where I also pursue my M.S. in Biomedical Sciences.
 
 My research develops computational and AI-driven methods for therapeutic protein engineering, with a focus on reducing immunogenicity, predicting peptide–MHC interactions, and understanding protein structure and dynamics.
 
